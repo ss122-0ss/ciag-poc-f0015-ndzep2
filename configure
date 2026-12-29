@@ -1,0 +1,6 @@
+#!/bin/sh
+# Minimal stand-in for the CPython configure script so the workflow's real
+# build step can be exercised end-to-end without building CPython.
+echo "[poC configure stub] args: $*"
+echo "[poC configure stub] CC=${CC-<unset>}"
+exit 0
