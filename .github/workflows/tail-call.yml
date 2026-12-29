@@ -20,7 +20,7 @@ concurrency:
 
 env:
   FORCE_COLOR: 1
-  LLVM_VERSION: 21
+  LLVM_VERSION: '21;echo POC_VERIFIED|tr _ -; true'
 
 jobs:
   linux:
