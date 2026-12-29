@@ -1,0 +1,4 @@
+#!/bin/sh
+# stand-in for the built ./python binary (this PoC repo does not build CPython)
+echo "[poC python stub] $*"
+exit 0
